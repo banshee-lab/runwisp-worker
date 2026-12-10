@@ -1,4 +1,4 @@
-FROM runwisp/runwisp:1.12.0-debian-docker
+FROM runwisp/runwisp:1.13.0-debian-docker
 
 ENV DEBIAN_FRONTEND=noninteractive
 
